@@ -4,26 +4,28 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-2%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-1-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-3%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-1-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-2-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 2 solutions
+- **JAVA**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.48 - Simple Arithmetic Expression Evaluator](./Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator) |
 | 2026-12-18 | [Q0.35 - Check Divisibility by 3](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) |
 | 2026-12-16 | [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (2 Problems)</b></summary>
+<summary><b>Level 1 (3 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.35 — Check Divisibility by 3](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) `Easy` · java
+- [Q0.48 — Simple Arithmetic Expression Evaluator](./Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator) `Easy` · java
 
 </details>
 
