@@ -13,8 +13,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.1-print-formatted-welcome-message",
       "lastSolvedAt": "2026-12-16T10:40:24.627Z"
+    },
+    "Q0.35": {
+      "questionId": "Q0.35",
+      "title": "Check Divisibility by 3",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.35-check-divisibility-by-3",
+      "lastSolvedAt": "2026-12-18T18:28:14.502Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T10:40:24.627Z"
+  "lastSynced": "2026-12-18T18:28:14.502Z"
 }
