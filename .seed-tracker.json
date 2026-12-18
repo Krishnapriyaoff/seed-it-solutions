@@ -65,8 +65,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.29-sort-three-integers",
       "lastSolvedAt": "2026-12-18T18:51:32.468Z"
+    },
+    "Q0.32": {
+      "questionId": "Q0.32",
+      "title": "Odd or Even Parity Check",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.32-odd-or-even-parity-check",
+      "lastSolvedAt": "2026-12-18T18:51:41.266Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T18:51:32.468Z"
+  "lastSynced": "2026-12-18T18:51:41.266Z"
 }
