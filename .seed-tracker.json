@@ -104,8 +104,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.45-check-vowel-or-consonant",
       "lastSolvedAt": "2026-12-18T18:51:58.232Z"
+    },
+    "Q0.152": {
+      "questionId": "Q0.152",
+      "title": "Average of Array Elements",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.152-average-of-array-elements",
+      "lastSolvedAt": "2026-12-23T17:21:29.172Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T18:51:58.232Z"
+  "lastSynced": "2026-12-23T17:21:29.172Z"
 }
